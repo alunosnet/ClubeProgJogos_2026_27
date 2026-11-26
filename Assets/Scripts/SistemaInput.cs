@@ -1,11 +1,14 @@
 using UnityEngine;
 
+/// <summary>
+/// Esta classe é um Singletone que se vai instanciar a ela própria e da qual só existe uma instância
+/// </summary>
 public class SistemaInput : MonoBehaviour
 {
     InputSystem_Actions inputActions;
     public static SistemaInput instance;
     public float EixoHorizontal; //-1 0 1
-    public bool Saltou; // Saltar TODO: altura do salto em função do tempo que carregou
+    public bool Saltou; // Saltar 
     public void Awake()
     {
         //garantir que só existe um

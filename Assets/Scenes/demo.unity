@@ -783,6 +783,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player
   velocidade: 5
+  forca_salto: 15
 --- !u!50 &811529396
 Rigidbody2D:
   serializedVersion: 5
